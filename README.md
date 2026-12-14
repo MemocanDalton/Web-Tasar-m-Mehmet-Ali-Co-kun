@@ -1,2 +1,2 @@
-# Web-Tasar-m-Mehmet-Ali-Co-kun
+# Web-Tasar-m-Mehmet-Ali-Coskun
 Coşkun İnşaat
