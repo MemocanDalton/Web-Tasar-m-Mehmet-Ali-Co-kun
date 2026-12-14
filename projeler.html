@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Coşkun İnşaat - Villa ve iç mekân proje portföyü.">
+  <title>Projelerimiz | Coşkun İnşaat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.svg" alt="Coşkun İnşaat Logosu">
+    </a>
+    <button class="menu-toggle" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="index.html">Ana Sayfa</a>
+      <a class="active" href="projeler.html">Projelerimiz</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <span class="eyebrow gold">PORTFÖYÜMÜZ</span>
+      <h1>Projelerimiz</h1>
+      <p>Modern mimari ve konfor odağında örnek çalışmalar.</p>
+    </section>
+
+    <section class="section-wrap project-page">
+      <div class="toolbar">
+        <div class="filters">
+          <button class="filter active" data-filter="all">Tümü</button>
+          <button class="filter" data-filter="villa">Villa</button>
+          <button class="filter" data-filter="interior">İç Mekân</button>
+          <button class="filter" data-filter="favorites">Favorilerim (<span id="favCount">0</span>)</button>
+        </div>
+      </div>
+
+      <div id="statusMessage" class="status-banner" aria-live="polite"></div>
+
+      <div class="project-grid" id="projectGrid">
+        <!-- Projeler data.json dosyasından Fetch API ile dinamik olarak yüklenir -->
+      </div>
+
+      <div class="table-section">
+        <span class="eyebrow gold">TEKNİK ÖZET</span>
+        <h2>Proje Karşılaştırma Tablosu</h2>
+        <div class="table-wrapper">
+          <table id="projectTable">
+            <thead>
+              <tr>
+                <th>Proje Adı</th>
+                <th>Kategori</th>
+                <th>Toplam Alan</th>
+                <th>Oda Planı</th>
+                <th>Teslim Süresi</th>
+                <th>Durum</th>
+              </tr>
+            </thead>
+            <tbody id="projectTableBody">
+              <tr>
+                <td>Doğayla İç İçe Villa</td>
+                <td>Villa</td>
+                <td>420 m²</td>
+                <td>5+2</td>
+                <td>14 Ay</td>
+                <td>Tamamlandı</td>
+              </tr>
+              <tr>
+                <td>Modern Yaşam Evi</td>
+                <td>Villa</td>
+                <td>360 m²</td>
+                <td>4+1</td>
+                <td>12 Ay</td>
+                <td>Devam Ediyor</td>
+              </tr>
+              <tr>
+                <td>Zarif İç Mekân</td>
+                <td>İç Mekân</td>
+                <td>240 m²</td>
+                <td>Özel İç Mimari</td>
+                <td>4 Ay</td>
+                <td>Tamamlandı</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <p class="notice">Bu sayfadaki proje isimleri ve görseller okul projesi için hazırlanmış temsili örneklerdir.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="index.html">
+      <img src="images/logo.svg" alt="Coşkun İnşaat">
+    </a>
+    <p>Hayallerinizi sağlam temeller üzerine inşa ediyoruz.</p>
+    <small>© 2026 Coşkun İnşaat · Tanıtım amaçlı örnek web sitesi</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

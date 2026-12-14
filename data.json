@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "title": "Doğayla İç İçe Villa",
+    "category": "villa",
+    "categoryLabel": "VİLLA · ÖRNEK ÇALIŞMA",
+    "image": "images/villa-proje-1.jpg",
+    "alt": "Doğayla iç içe modern villa",
+    "description": "Geniş cam yüzeyler ve doğal çevreyle uyumlu mimari.",
+    "area": "420 m²",
+    "rooms": "5+2",
+    "duration": "14 Ay",
+    "status": "Tamamlandı"
+  },
+  {
+    "id": 2,
+    "title": "Modern Yaşam Evi",
+    "category": "villa",
+    "categoryLabel": "VİLLA · ÖRNEK ÇALIŞMA",
+    "image": "images/villa-proje-2.jpg",
+    "alt": "Modern yaşam evi dış cephe",
+    "description": "Açık planlı yaşam alanları ve sade dış cephe.",
+    "area": "360 m²",
+    "rooms": "4+1",
+    "duration": "12 Ay",
+    "status": "Devam Ediyor"
+  },
+  {
+    "id": 3,
+    "title": "Zarif İç Mekân",
+    "category": "interior",
+    "categoryLabel": "İÇ MEKÂN · ÖRNEK ÇALIŞMA",
+    "image": "images/villa-proje-3.jpg",
+    "alt": "Zarif iç mekân salon tasarımı",
+    "description": "Doğal tonlar ve dengeli malzeme kullanımı.",
+    "area": "240 m²",
+    "rooms": "Özel İç Mimari",
+    "duration": "4 Ay",
+    "status": "Tamamlandı"
+  }
+]

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Coşkun İnşaat - Proje talebi ve iletişim formu.">
+  <title>İletişim | Coşkun İnşaat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.svg" alt="Coşkun İnşaat Logosu">
+    </a>
+    <button class="menu-toggle" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="projeler.html">Projelerimiz</a>
+      <a class="active" href="iletisim.html">İletişim</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <span class="eyebrow gold">İLETİŞİM</span>
+      <h1>Projenizi konuşalım.</h1>
+      <p>Hayalinizdeki yaşam alanı için bize mesaj bırakın.</p>
+    </section>
+
+    <section class="section-wrap contact-layout">
+      <div class="contact-info">
+        <span class="eyebrow gold">BİZE ULAŞIN</span>
+        <h2>İyi bir fikir,<br><em>iyi bir görüşmeyle başlar.</em></h2>
+        <p>Projenizle ilgili sorularınızı veya teklif taleplerinizi form aracılığıyla iletebilirsiniz. Yazdığınız bilgiler tarayıcı taslağı olarak otomatik kaydedilir.</p>
+        <div class="info-line">
+          <span>TELEFON</span>
+          <strong>+90 (5XX) XXX XX XX</strong>
+        </div>
+        <div class="info-line">
+          <span>E-POSTA</span>
+          <strong>info@coskuninsaat.example</strong>
+        </div>
+        <small class="notice">İletişim bilgileri örnek olarak yazılmıştır; gerçek bilgilerle değiştirilmelidir.</small>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <label for="fullName">
+          Adınız Soyadınız
+          <input type="text" id="fullName" name="name" required placeholder="Adınızı yazın">
+        </label>
+        <label for="emailInput">
+          E-posta adresiniz
+          <input type="email" id="emailInput" name="email" required placeholder="ornek@mail.com">
+        </label>
+        <label for="serviceSelect">
+          İlgilendiğiniz hizmet
+          <select id="serviceSelect" name="service" required>
+            <option value="">Seçiniz</option>
+            <option value="Villa inşaatı">Villa inşaatı</option>
+            <option value="Özel tasarım">Özel tasarım</option>
+            <option value="Anahtar teslim proje">Anahtar teslim proje</option>
+            <option value="Diğer">Diğer</option>
+          </select>
+        </label>
+        <label for="messageInput">
+          Proje hakkında mesajınız
+          <textarea id="messageInput" name="message" rows="5" required placeholder="Projenizden kısaca bahsedin (en az 15 karakter)..."></textarea>
+        </label>
+        <div class="form-actions">
+          <button class="button" type="submit">Mesajı gönder <span>↗</span></button>
+          <button class="button-secondary" type="button" id="clearDraftBtn">Taslağı Temizle</button>
+        </div>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="index.html">
+      <img src="images/logo.svg" alt="Coşkun İnşaat">
+    </a>
+    <p>Hayallerinizi sağlam temeller üzerine inşa ediyoruz.</p>
+    <small>© 2026 Coşkun İnşaat · Tanıtım amaçlı örnek web sitesi</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
